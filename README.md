@@ -19,6 +19,31 @@
 
 ---
 
+## 🛡️ Featured: AICAudit
+
+**Evidence-driven AI code audit for Python.** Every verdict ships with a machine-checkable taint path (source → hops → sink) — static analysis proves the dataflow, the LLM judges it with receipts, and nothing is ever silently hidden.
+
+<p align="center">
+  <a href="https://pypi.org/project/aicaudit/"><img src="https://img.shields.io/pypi/v/aicaudit?color=6366f1&label=PyPI" alt="PyPI"/></a>
+  <a href="https://github.com/IhateStomachProblems/aicaudit/actions/workflows/ci.yml"><img src="https://github.com/IhateStomachProblems/aicaudit/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
+  <img src="https://img.shields.io/badge/tests-305%20passed-brightgreen" alt="Tests"/>
+  <img src="https://img.shields.io/badge/license-MIT-blue" alt="License"/>
+</p>
+
+```bash
+pip install aicaudit
+aicaudit scan ./src --ai
+```
+
+- 🔍 **Taint engine** — proves constants safe, kills classic SAST false positives
+- 🤖 **AI verdicts with receipts** — three-state, fail-safe, evidence-grounded prompts
+- 📊 **Honest benchmarks** — 100% precision/recall on the labeled corpus, methodology reproducible, Bandit comparison included
+- 🖥️ **Offline-first Web UI** — taint path stepper, fix diff-preview/apply/rollback
+
+→ [Repository](https://github.com/IhateStomachProblems/aicaudit) · [PyPI](https://pypi.org/project/aicaudit/) · [Benchmarks](https://github.com/IhateStomachProblems/aicaudit/blob/main/benchmarks/RESULTS.md) · [Changelog](https://github.com/IhateStomachProblems/aicaudit/blob/main/CHANGELOG.md)
+
+---
+
 ## 🚀 About Me
 
 - 🔭 I'm working on **AI-powered code audit tools** and **security automation**
