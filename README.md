@@ -40,7 +40,7 @@ aicaudit scan ./src --ai
 - 📊 **Honest benchmarks** — 100% precision/recall on the labeled corpus, methodology reproducible, Bandit comparison included
 - 🖥️ **Offline-first Web UI** — taint path stepper, fix diff-preview/apply/rollback
 
-→ [Repository](https://github.com/IhateStomachProblems/aicaudit) · [PyPI](https://pypi.org/project/aicaudit/) · [Benchmarks](https://github.com/IhateStomachProblems/aicaudit/blob/main/benchmarks/RESULTS.md) · [Changelog](https://github.com/IhateStomachProblems/aicaudit/blob/main/CHANGELOG.md)
+→ [Repository](https://github.com/IhateStomachProblems/aicaudit) · [PyPI](https://pypi.org/project/aicaudit/) · [Use it as an MCP server in your AI editor](https://github.com/IhateStomachProblems/aicaudit#inside-your-ai-editor-mcp--skill) · [PyPI](https://pypi.org/project/aicaudit/) · [Benchmarks](https://github.com/IhateStomachProblems/aicaudit/blob/main/benchmarks/RESULTS.md) · [Changelog](https://github.com/IhateStomachProblems/aicaudit/blob/main/CHANGELOG.md)
 
 ---
 
