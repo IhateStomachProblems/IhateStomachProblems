@@ -1,20 +1,9 @@
 # IhateStomachProblems
 
-Python developer focused on security tooling and static analysis.
+Python on Windows, mostly static analysis. I like tools that can point at the exact line where they got an idea.
 
-## Work
+**[aicaudit](https://github.com/IhateStomachProblems/aicaudit)** — taint analysis for Python, as a CLI, a local web UI and an MCP server. MIT, on PyPI. A model only gets involved once the engine has a path to show it.
 
-- **Static analysis for Python** — taint tracking, source-to-sink evidence paths, and cutting SAST false positives. Author of [aicaudit](https://github.com/IhateStomachProblems/aicaudit) (MIT, on PyPI): a CLI, a local web UI, and an MCP server.
-- **LLM-integrated tooling** — designs where the model judges evidence the static engine has already verified, instead of guessing from snippets; verdicts are three-state, so uncertain output is marked rather than dropped.
-- **Open-source contributions** — fixes in review in [FastMCP](https://github.com/PrefectHQ/fastmcp) (CLI generation, dev-log hardening) and [pydantic/httpx2](https://github.com/pydantic/httpx2) (HTTP/2 early responses during uploads, per-pool TLS context caching).
+A finding without a reproducible path is a guess. Most SAST noise is a design problem, not a tuning problem.
 
-## Environment
-
-Windows as the primary development and test machine — a fair number of upstream bugs only reproduce there.
-
-## Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=IhateStomachProblems&show_icons=true&count_private=true" alt="GitHub Stats" width="48%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IhateStomachProblems&layout=compact" alt="Top Languages" width="38%"/>
-</div>
+Windows is the main machine. Most of the bugs I run into, I run into because of that.
